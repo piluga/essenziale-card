@@ -306,7 +306,7 @@ function mostraVociHome() {
     $('riga-promo').classList.toggle('hidden', !home.promo);
 }
 function dashboard() {
-    $('user-name').textContent = prefs.nascondiNome ? 'La tua Fidelity Card' : testo(prefs.nomeCustom) || testo(profilo.nome) || 'Cliente';
+    $('user-name').textContent = prefs.nascondiNome ? 'La tua Card' : testo(prefs.nomeCustom) || testo(profilo.nome) || 'Cliente';
     $('user-saluto').classList.toggle('hidden', !!prefs.nascondiNome);
     document.querySelector('.user-icon').classList.toggle('hidden', !!prefs.nascondiAvatar);
     $('user-punti').textContent = (numero(profilo.punti) ?? 0).toLocaleString('it-IT');
@@ -494,8 +494,8 @@ function eliminaSelezionati() {
     $('confirm-message').textContent = !altri.length
         ? 'Eliminare ' + quanti + '? ' + (ids.length === 1 ? 'Sparirà' : 'Spariranno') + ' anche dalla chat del negozio, su tutti i dispositivi.'
         : miei.length
-            ? 'Eliminare ' + quanti + ' su TUTTI i dispositivi? Quelli scritti da te spariranno anche dalla chat del negozio; quelli del negozio restano nel suo storico, come i movimenti Fidelity.'
-            : 'Eliminare ' + quanti + ' dalla tua conversazione su TUTTI i dispositivi? Lo storico del negozio e i movimenti Fidelity saranno conservati.';
+            ? 'Eliminare ' + quanti + ' su TUTTI i dispositivi? Quelli scritti da te spariranno anche dalla chat del negozio; quelli del negozio restano nel suo storico, come i movimenti punti.'
+            : 'Eliminare ' + quanti + ' dalla tua conversazione su TUTTI i dispositivi? Lo storico del negozio e i movimenti punti saranno conservati.';
     $('confirm-modal').classList.add('active');
     const gen = generazione, scheda = profilo.scheda;
     $('btn-confirm-action').onclick = async () => {

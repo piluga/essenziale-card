@@ -1,7 +1,7 @@
 {
-  "name": "Essenziale Fidelity",
+  "name": "Essenziale Card",
   "short_name": "Essenziale",
-  "description": "La tua Fidelity Card digitale sempre con te.",
+  "description": "La tua Card digitale sempre con te.",
   "start_url": "./index.html",
   "display": "standalone",
   "background_color": "#F2F3F6",
