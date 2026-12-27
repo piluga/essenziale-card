@@ -8,7 +8,7 @@
   "theme_color": "#0D4A3A",
   "orientation": "portrait",
   "related_applications": [
-    { "platform": "webapp", "url": "https://piluga.github.io/Essenziale-Fidelity/manifest.json" }
+    { "platform": "webapp", "url": "https://piluga.github.io/essenziale-card/manifest.json" }
   ],
   "icons": [
     {
